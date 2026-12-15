@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.shatangju.bellnight",
+    "restype": "quick_app",
+    "name": "月下狸行",
+    "description": "游戏免费。首次游玩需从网盘下载同名安卓同步器，在手机上解锁一次，之后即可离线游玩。作者可能从同步器下载中获得网盘佣金，用于持续维护和更新游戏。\n\n屋檐上明明有只狸猫，灯光一扫，却只剩一盏石灯笼。\n\n在《月下狸行》里，按住红条就跑，松手就能化形。刚被照亮时松手，连巡夜的鸮也会被你骗过去。灯灭了，快跑！还可以上下划翻檐，或用一片树叶隐身穿过灯阵。每收集两点萤火，就能多用一次叶遁。\n\n到了鸟居，只抱一只金铃，还是两只一起拿走？双铃更值钱，可跑起来更容易响。记得松手捂铃，不然上下两层都会亮起红灯。\n\n四座城各有四枚铃印。试试每天变化的委托，或连跑四城，每程挑一种本领。结算后可以逐盏灯复盘，看看自己在哪里露了馅。旧版进度保留在「经典灯阵」。\n\n首次解锁\n1. 断开其他管理工具与设备的连接，让小米运动健康在后台保持连接。\n2. 打开腕上游戏和手机同步器，允许通信权限。若未弹出授权窗口，点「申请权限」。\n3. 在同步器中点「解锁游戏」，等腕上出现游戏菜单。",
+    "preview": [
+      "media/0.png",
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/月下狸行-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
